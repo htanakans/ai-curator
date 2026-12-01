@@ -1,5 +1,9 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-01 10:56** · <a href="https://sakana.ai/api-platform" target="_blank"><strong>Sakana API Platform AI API platform</strong></a> — <em>Sakana AI News</em>
+- **2026-12-01 10:56** · <a href="https://cohere.com/blog/what-is-an-agent-harness" target="_blank"><strong>What is an agent harness and why does it matter? Nov 30, 2026 7 min read</strong></a> — <em>Cohere Blog</em>
+- **2026-11-30 17:00** · <a href="https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents" target="_blank"><strong>Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents</strong></a> — <em>NVIDIA Technical Blog</em>
+  - Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is
 - **2026-11-24 18:44** · <a href="https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers" target="_blank"><strong>How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers</strong></a> — <em>NVIDIA Technical Blog</em>
   - Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world
 - **2026-11-24 17:00** · <a href="https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core" target="_blank"><strong>Prepare Market Data for Forecasting with NVIDIA Megatron Core</strong></a> — <em>NVIDIA Technical Blog</em>
@@ -276,9 +280,3 @@
 - **2026-08-24 22:46** · <a href="https://mistral.ai/news/mistral-x-humain" target="_blank"><strong>Mistral x HUMAIN</strong></a> — <em>Mistral AI News</em>
 - **2026-08-24 15:08** · <a href="https://developer.nvidia.com/blog/giga-scale-ai-ethernet-evolution-spectrum-x-ethernet-rewrites-rules" target="_blank"><strong>Giga-Scale AI and the Ethernet Evolution: How Spectrum-X Ethernet Rewrites the Rules</strong></a> — <em>NVIDIA Technical Blog</em>
   - The massive growth of generative AI has fundamentally altered data center design. As distributed model training scales to span hundreds of thousands of GPUs,...
-- **2026-08-24 15:00** · <a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt" target="_blank"><strong>NVIDIA Vera Rubin and Blackwell Set a New Standard for Agentic AI Performance per Watt</strong></a> — <em>NVIDIA Technical Blog</em>
-  - AI agents have expanded inference from single-turn interactions into multi-step workflows that reason, invoke tools, coordinate subagents, and carry growing...
-- **2026-08-24 15:00** · <a href="https://developer.nvidia.com/blog/nvidia-bluefield-4-powers-new-scale-in-network-infrastructure-for-agentic-ai-factories" target="_blank"><strong>NVIDIA BlueField-4 Powers New Scale-In Network Infrastructure for Agentic AI Factories</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Traditional cloud infrastructure was designed for predictable, general-purpose workloads and standard interfaces. Agentic AI factories connect diverse users,...
-- **2026-08-24 15:00** · <a href="https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-unlocks-ultrafast-interactivity-at-long-context-on-nvidia-vera-rubin" target="_blank"><strong>How NVIDIA Groq 3 LPX Unlocks Ultrafast Interactivity at Long Context on NVIDIA Vera Rubin</strong></a> — <em>NVIDIA Technical Blog</em>
-  - NVIDIA Groq 3 LPX is the interactive AI inference accelerator for the NVIDIA Vera Rubin platform. At the core of the platform is NVIDIA Vera Rubin NVL72, the...
