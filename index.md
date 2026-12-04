@@ -1,5 +1,6 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-04 11:05** · <a href="https://renue.co.jp/posts/prtimes-91-plc-change-simulation" target="_blank"><strong>2026.12.04 AIネイティブなラダー・ST開発ツール「PLC Studio」にPLC変更シミュレーションが実装|PLC置き換え後の動きをAIが事前検証 PLC StudioにPLC変更シミュレーションを実装。別メーカーへの置き換え後の動きや隣接工程との信号の受け渡しを仮想ラインで事前に確認できます。</strong></a> — <em>renue ニュース</em>
 - **2026-12-03 21:35** · <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank"><strong>Joint statement on transition to post-quantum cryptography</strong></a> — <em>Anthropic News</em>
 - **2026-12-02 17:29** · <a href="https://mistral.ai/news/glm-5-4" target="_blank"><strong>Engineering GLM-5.4 is now available on Mistral Cloud, on day zero. Mistral Cloud now offers GLM-5.4, Z.ai窶冱 flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. December 2, 2026 By Mistral</strong></a> — <em>Mistral AI News</em>
 - **2026-12-02 17:29** · <a href="https://mistral.ai/news/content-authenticity" target="_blank"><strong>Engineering Content authenticity and detection tools for generative AI transparency December 2, 2026 By Mistral</strong></a> — <em>Mistral AI News</em>
@@ -280,4 +281,3 @@
 - **2026-08-29 03:45** · <a href="https://cohere.com/blog/generative-ai-for-business" target="_blank"><strong>Generative AI for business: Use cases, benefits, and adoption Aug 28, 2026 7 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-08-28 06:09** · <a href="https://cohere.com/blog/parse" target="_blank"><strong>Introducing Parse: Enterprise document intelligence at scale A high-throughput vision parsing model with the strongest price-performance profile on the market. Aug 27, 2026 5 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-08-28 06:09** · <a href="https://cohere.com/blog/forward-deployed-engineers-capability-building" target="_blank"><strong>Why forward-deployed engineers should build capability, not dependency Aug 27, 2026 5 min read</strong></a> — <em>Cohere Blog</em>
-- **2026-08-28 06:09** · <a href="https://cohere.com/blog/cohere-signs-eu-code-of-practice" target="_blank"><strong>Cohere signs EU Code of Practice on Transparency of AI-Generated Content Jul 31, 2026 1 min read</strong></a> — <em>Cohere Blog</em>
