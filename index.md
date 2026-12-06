@@ -1,5 +1,6 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-06 03:17** · <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank"><strong>Joint statement from Anthropic and OpenAI on recent advances in cryptography</strong></a> — <em>Anthropic News</em>
 - **2026-12-05 03:41** · <a href="https://cohere.com/blog/sovereign-ai-in-germany" target="_blank"><strong>Sovereign AI in Germany Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment. Dec 04, 2026 8 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-12-04 16:00** · <a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization" target="_blank"><strong>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</strong></a> — <em>NVIDIA Technical Blog</em>
   - In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...
@@ -281,4 +282,3 @@
 - **2026-09-01 01:21** · <a href="https://www.anthropic.com/news/improving-alignment-security-efforts" target="_blank"><strong>Aug 31, 2026 Improving our alignment and security efforts</strong></a> — <em>Anthropic News</em>
 - **2026-08-31 16:30** · <a href="https://developer.nvidia.com/blog/run-nvidia-bionemo-nim-microservices-for-protein-structure-prediction-in-claude-science" target="_blank"><strong>Run NVIDIA BioNeMo NIM Microservices for Protein Structure Prediction in Claude Science</strong></a> — <em>NVIDIA Technical Blog</em>
   - Agentic AI is changing how research is done. AI scientists can read papers, propose hypotheses, call models, and determine which experiments to prioritize next.
-- **2026-08-29 03:45** · <a href="https://cohere.com/blog/generative-ai-for-business" target="_blank"><strong>Generative AI for business: Use cases, benefits, and adoption Aug 28, 2026 7 min read</strong></a> — <em>Cohere Blog</em>
