@@ -1,5 +1,6 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-08 07:45** · <a href="https://cohere.com/blog/transcribe-2" target="_blank"><strong>Learn more</strong></a> — <em>Cohere Blog</em>
 - **2026-12-06 03:17** · <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank"><strong>Joint statement from Anthropic and OpenAI on recent advances in cryptography</strong></a> — <em>Anthropic News</em>
 - **2026-12-05 03:41** · <a href="https://cohere.com/blog/sovereign-ai-in-germany" target="_blank"><strong>Sovereign AI in Germany Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment. Dec 04, 2026 8 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-12-04 16:00** · <a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization" target="_blank"><strong>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</strong></a> — <em>NVIDIA Technical Blog</em>
@@ -280,5 +281,3 @@
 - **2026-09-01 15:00** · <a href="https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending" target="_blank"><strong>How to Size GPUs for AI Inference and TCO Without Overspending</strong></a> — <em>NVIDIA Technical Blog</em>
   - The surge in AI adoption is transforming everything from chatbots to content generation. Still, a common pain point remains: How can organizations confidently..
 - **2026-09-01 01:21** · <a href="https://www.anthropic.com/news/improving-alignment-security-efforts" target="_blank"><strong>Aug 31, 2026 Improving our alignment and security efforts</strong></a> — <em>Anthropic News</em>
-- **2026-08-31 16:30** · <a href="https://developer.nvidia.com/blog/run-nvidia-bionemo-nim-microservices-for-protein-structure-prediction-in-claude-science" target="_blank"><strong>Run NVIDIA BioNeMo NIM Microservices for Protein Structure Prediction in Claude Science</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Agentic AI is changing how research is done. AI scientists can read papers, propose hypotheses, call models, and determine which experiments to prioritize next.
