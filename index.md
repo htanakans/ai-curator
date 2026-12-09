@@ -1,5 +1,7 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-08 17:00** · <a href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency" target="_blank"><strong>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</strong></a> — <em>NVIDIA Technical Blog</em>
+  - Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...
 - **2026-12-08 07:45** · <a href="https://cohere.com/blog/transcribe-2" target="_blank"><strong>Learn more</strong></a> — <em>Cohere Blog</em>
 - **2026-12-06 03:17** · <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank"><strong>Joint statement from Anthropic and OpenAI on recent advances in cryptography</strong></a> — <em>Anthropic News</em>
 - **2026-12-05 03:41** · <a href="https://cohere.com/blog/sovereign-ai-in-germany" target="_blank"><strong>Sovereign AI in Germany Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment. Dec 04, 2026 8 min read</strong></a> — <em>Cohere Blog</em>
@@ -280,4 +282,3 @@
   - AI is changing the pace of cybersecurity. Agentic systems can coordinate work and pursue complex objectives over long horizons. Security teams are beginning to.
 - **2026-09-01 15:00** · <a href="https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending" target="_blank"><strong>How to Size GPUs for AI Inference and TCO Without Overspending</strong></a> — <em>NVIDIA Technical Blog</em>
   - The surge in AI adoption is transforming everything from chatbots to content generation. Still, a common pain point remains: How can organizations confidently..
-- **2026-09-01 01:21** · <a href="https://www.anthropic.com/news/improving-alignment-security-efforts" target="_blank"><strong>Aug 31, 2026 Improving our alignment and security efforts</strong></a> — <em>Anthropic News</em>
