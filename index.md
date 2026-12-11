@@ -1,5 +1,9 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-11 11:36** · <a href="https://www.anthropic.com/news/risk-report-updates" target="_blank"><strong>Updating the alignment and AI R&D risk assessments from our August Risk Report</strong></a> — <em>Anthropic News</em>
+- **2026-12-11 11:36** · <a href="https://mistral.ai/news/mistral-crash-dynamics" target="_blank"><strong>Introducing Mistral Crash Dynamics.</strong></a> — <em>Mistral AI News</em>
+- **2026-12-10 17:00** · <a href="https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix" target="_blank"><strong>Develop NVIDIA OptiX Applications Faster with MockOptix</strong></a> — <em>NVIDIA Technical Blog</em>
+  - AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...
 - **2026-12-08 17:00** · <a href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency" target="_blank"><strong>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</strong></a> — <em>NVIDIA Technical Blog</em>
   - Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...
 - **2026-12-08 07:45** · <a href="https://cohere.com/blog/transcribe-2" target="_blank"><strong>Learn more</strong></a> — <em>Cohere Blog</em>
@@ -277,8 +281,3 @@
 - **2026-09-03 00:18** · <a href="https://cohere.com/blog/how-small-models-can-make-a-big-impact-for-enterprises" target="_blank"><strong>How small AI models can make a big impact for enterprises Sep 02, 2026 7 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-09-02 17:15** · <a href="https://developer.nvidia.com/blog/the-modern-cuda-toolbox-in-practice-a-step-by-step-optimization-walkthrough" target="_blank"><strong>The Modern CUDA Toolbox in Practice: A Step-by-Step Optimization Walkthrough</strong></a> — <em>NVIDIA Technical Blog</em>
   - NVIDIA CUDA remains the foundation of GPU-accelerated computing, powering everything from scientific simulations to large-scale AI training. But writing...
-- **2026-09-02 00:17** · <a href="https://www.anthropic.com/news/enterprise-frontier-safeguards" target="_blank"><strong>Sep 1, 2026 Announcements Developing Enterprise Frontier Safeguards with our customers</strong></a> — <em>Anthropic News</em>
-- **2026-09-01 17:00** · <a href="https://developer.nvidia.com/blog/building-an-adaptive-agentic-cybersecurity-system-with-nvidia-nemotron" target="_blank"><strong>Building an Adaptive Agentic Cybersecurity System with NVIDIA Nemotron</strong></a> — <em>NVIDIA Technical Blog</em>
-  - AI is changing the pace of cybersecurity. Agentic systems can coordinate work and pursue complex objectives over long horizons. Security teams are beginning to.
-- **2026-09-01 15:00** · <a href="https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending" target="_blank"><strong>How to Size GPUs for AI Inference and TCO Without Overspending</strong></a> — <em>NVIDIA Technical Blog</em>
-  - The surge in AI adoption is transforming everything from chatbots to content generation. Still, a common pain point remains: How can organizations confidently..
