@@ -1,5 +1,10 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-15 16:03** · <a href="https://renue.co.jp/posts/prtimes-93-cross-marketing-group" target="_blank"><strong>2026.12.15 renue、クロス・マーケティンググループに参画 renueは、クロス・マーケティンググループへの参画を通じて、より多くの企業に生成AIの業務実装支援を届けます。</strong></a> — <em>renue ニュース</em>
+- **2026-12-15 16:00** · <a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents" target="_blank"><strong>NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents</strong></a> — <em>NVIDIA Technical Blog</em>
+  - Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...
+- **2026-12-14 17:00** · <a href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin" target="_blank"><strong>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</strong></a> — <em>NVIDIA Technical Blog</em>
+  - In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...
 - **2026-12-11 11:36** · <a href="https://www.anthropic.com/news/risk-report-updates" target="_blank"><strong>Updating the alignment and AI R&D risk assessments from our August Risk Report</strong></a> — <em>Anthropic News</em>
 - **2026-12-11 11:36** · <a href="https://mistral.ai/news/mistral-crash-dynamics" target="_blank"><strong>Introducing Mistral Crash Dynamics.</strong></a> — <em>Mistral AI News</em>
 - **2026-12-10 17:00** · <a href="https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix" target="_blank"><strong>Develop NVIDIA OptiX Applications Faster with MockOptix</strong></a> — <em>NVIDIA Technical Blog</em>
@@ -276,8 +281,3 @@
 - **2026-09-04 16:21** · <a href="https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson" target="_blank"><strong>Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson</strong></a> — <em>NVIDIA Technical Blog</em>
   - Running reasoning and agentic AI at the edge has been harder than it needs to be. Until recently, models capable of multi-step reasoning were too large to run..
 - **2026-09-04 00:08** · <a href="https://cohere.com/blog/automations-early-footprint" target="_blank"><strong>Automation’s Early Footprint Where AI Agents Are (and Aren’t) Being Built Sep 03, 2026 13 min read</strong></a> — <em>Cohere Blog</em>
-- **2026-09-03 22:36** · <a href="https://developer.nvidia.com/blog/how-to-carry-user-identity-across-federated-kubernetes-and-ai-platforms" target="_blank"><strong>How to Carry User Identity Across Federated Kubernetes and AI Platforms</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a notebook
-- **2026-09-03 00:18** · <a href="https://cohere.com/blog/how-small-models-can-make-a-big-impact-for-enterprises" target="_blank"><strong>How small AI models can make a big impact for enterprises Sep 02, 2026 7 min read</strong></a> — <em>Cohere Blog</em>
-- **2026-09-02 17:15** · <a href="https://developer.nvidia.com/blog/the-modern-cuda-toolbox-in-practice-a-step-by-step-optimization-walkthrough" target="_blank"><strong>The Modern CUDA Toolbox in Practice: A Step-by-Step Optimization Walkthrough</strong></a> — <em>NVIDIA Technical Blog</em>
-  - NVIDIA CUDA remains the foundation of GPU-accelerated computing, powering everything from scientific simulations to large-scale AI training. But writing...
