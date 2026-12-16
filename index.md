@@ -1,5 +1,6 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-16 09:53** · <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" target="_blank"><strong>Disrupting the use of Claude in a deceptive recruitment operation for Russia窶冱 war in Ukraine</strong></a> — <em>Anthropic News</em>
 - **2026-12-15 16:03** · <a href="https://renue.co.jp/posts/prtimes-93-cross-marketing-group" target="_blank"><strong>2026.12.15 renue、クロス・マーケティンググループに参画 renueは、クロス・マーケティンググループへの参画を通じて、より多くの企業に生成AIの業務実装支援を届けます。</strong></a> — <em>renue ニュース</em>
 - **2026-12-15 16:00** · <a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents" target="_blank"><strong>NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents</strong></a> — <em>NVIDIA Technical Blog</em>
   - Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...
@@ -280,4 +281,3 @@
   - Enterprise work spans messages, decisions, projects, and obligations that change over time. An AI agent that starts without this context must reconstruct it...
 - **2026-09-04 16:21** · <a href="https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson" target="_blank"><strong>Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson</strong></a> — <em>NVIDIA Technical Blog</em>
   - Running reasoning and agentic AI at the edge has been harder than it needs to be. Until recently, models capable of multi-step reasoning were too large to run..
-- **2026-09-04 00:08** · <a href="https://cohere.com/blog/automations-early-footprint" target="_blank"><strong>Automation’s Early Footprint Where AI Agents Are (and Aren’t) Being Built Sep 03, 2026 13 min read</strong></a> — <em>Cohere Blog</em>
