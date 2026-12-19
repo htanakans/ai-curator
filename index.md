@@ -1,5 +1,7 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-18 17:00** · <a href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo" target="_blank"><strong>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</strong></a> — <em>NVIDIA Technical Blog</em>
+  - An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on..
 - **2026-12-18 01:32** · <a href="https://cohere.com/north-code" target="_blank"><strong>North Code Enterprise AI coding platform</strong></a> — <em>Cohere Blog</em>
 - **2026-12-18 01:32** · <a href="https://cohere.com/blog/video-interview-amd-cohere" target="_blank"><strong>Video interview: Why AMD partners with Cohere Dec 17, 2026 1 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-12-18 01:32** · <a href="https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique" target="_blank"><strong>How AI amplifies what makes us unique Dec 17, 2026 3 min read</strong></a> — <em>Cohere Blog</em>
@@ -280,4 +282,3 @@
 - **2026-09-14 16:39** · <a href="https://developer.nvidia.com/blog/accelerating-dropless-moe-training-in-jax-with-nvidia-transformer-engine" target="_blank"><strong>Accelerating Dropless MoE Training in JAX with NVIDIA Transformer Engine</strong></a> — <em>NVIDIA Technical Blog</em>
   - Mixture of experts (MoE) has become one of the defining architectural trends in large-scale AI model training. DeepSeek, Qwen, and Mixtral are examples of MoE..
 - **2026-09-14 00:15** · <a href="https://renue.co.jp/posts/kensetsu-it-guide-drawing-agent-cleanup" target="_blank"><strong>2026.09.13 「建設ITガイド」にDrawing Agentの「図面クリーンアップ」機能が掲載されました 「建設ITガイドWEB」の新製品ニュースで、Drawing Agentの「図面クリーンアップ」機能をご紹介いただきました。</strong></a> — <em>renue ニュース</em>
-- **2026-09-14 00:14** · <a href="https://cohere.com/blog/who-gets-to-define-the-rules-for-ai" target="_blank"><strong>Who Gets to Define the Rules for AI? AI Needs Evidenced Standards, Not A Cartel Sep 13, 2026 15 min read</strong></a> — <em>Cohere Blog</em>
