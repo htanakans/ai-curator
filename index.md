@@ -1,5 +1,8 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-22 03:22** · <a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank"><strong>Updating Claude窶冱 constitution We窶况e updated Claude窶冱 constitution, which describes the character and behavior we窶决e aiming for in training Claude.</strong></a> — <em>Anthropic News</em>
+- **2026-12-22 03:22** · <a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank"><strong>Piloting a speed limit on AI self-improvement</strong></a> — <em>Anthropic News</em>
+- **2026-12-22 03:22** · <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank"><strong>Introducing Claude Opusツ5.6 and Claude Sonnetツ5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</strong></a> — <em>Anthropic News</em>
 - **2026-12-18 17:00** · <a href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo" target="_blank"><strong>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</strong></a> — <em>NVIDIA Technical Blog</em>
   - An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on..
 - **2026-12-18 01:32** · <a href="https://cohere.com/north-code" target="_blank"><strong>North Code Enterprise AI coding platform</strong></a> — <em>Cohere Blog</em>
@@ -277,8 +280,3 @@
   - For operators of large-scale AI factories, maximizing continuous output is essential for productivity. In massive-scale AI training, every GPU in the cluster...
 - **2026-09-15 16:55** · <a href="https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-deterministic-execution-drives-power-efficient-high-interactivity-inference-on-nvidia-vera-rubin" target="_blank"><strong>How NVIDIA Groq 3 LPX Deterministic Execution Drives Power-Efficient High-Interactivity Inference on NVIDIA Vera Rubin</strong></a> — <em>NVIDIA Technical Blog</em>
   - Power is a defining constraint for AI factories. As AI workloads demand a full compute platform to serve them, each component of that platform must maximize...
-- **2026-09-15 15:00** · <a href="https://developer.nvidia.com/blog/scaling-federated-learning-across-docker-kubernetes-and-slurm-with-nvidia-flare" target="_blank"><strong>Scaling Federated Learning Across Docker, Kubernetes, and Slurm with NVIDIA FLARE</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Federated learning (FL) projects often begin with a straightforward setup: one server, a few clients, and one dataset at each site. As those projects grow, the.
-- **2026-09-14 16:39** · <a href="https://developer.nvidia.com/blog/accelerating-dropless-moe-training-in-jax-with-nvidia-transformer-engine" target="_blank"><strong>Accelerating Dropless MoE Training in JAX with NVIDIA Transformer Engine</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Mixture of experts (MoE) has become one of the defining architectural trends in large-scale AI model training. DeepSeek, Qwen, and Mixtral are examples of MoE..
-- **2026-09-14 00:15** · <a href="https://renue.co.jp/posts/kensetsu-it-guide-drawing-agent-cleanup" target="_blank"><strong>2026.09.13 「建設ITガイド」にDrawing Agentの「図面クリーンアップ」機能が掲載されました 「建設ITガイドWEB」の新製品ニュースで、Drawing Agentの「図面クリーンアップ」機能をご紹介いただきました。</strong></a> — <em>renue ニュース</em>
