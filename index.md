@@ -1,5 +1,7 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-23 02:23** · <a href="https://mistral.ai/news/mistral-discovery" target="_blank"><strong>Mistral Discovery: Frontier AI in the hands of scientists</strong></a> — <em>Mistral AI News</em>
+- **2026-12-23 02:23** · <a href="https://cohere.com/blog/from-ai-agents-to-human-agency" target="_blank"><strong>From AI agents to human agency: four trends to watch in 2027 2026 saw huge advances in AI agents. What will that mean for the future of work, workers, and human agency? Dec 22, 2026 8 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-12-22 03:22** · <a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank"><strong>Updating Claude窶冱 constitution We窶况e updated Claude窶冱 constitution, which describes the character and behavior we窶决e aiming for in training Claude.</strong></a> — <em>Anthropic News</em>
 - **2026-12-22 03:22** · <a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank"><strong>Piloting a speed limit on AI self-improvement</strong></a> — <em>Anthropic News</em>
 - **2026-12-22 03:22** · <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank"><strong>Introducing Claude Opusツ5.6 and Claude Sonnetツ5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</strong></a> — <em>Anthropic News</em>
@@ -276,7 +278,3 @@
   - AI agents are moving from cloud data centers to vehicles, robots, and other edge devices. Unlike a chatbot that answers a single prompt, an agent works through.
 - **2026-09-16 16:28** · <a href="https://developer.nvidia.com/blog/translating-cuda-tile-operations-from-python-to-rust-using-agentic-ai" target="_blank"><strong>Translating CUDA Tile Operations from Python to Rust Using Agentic AI</strong></a> — <em>NVIDIA Technical Blog</em>
   - cuTile Rust (cutile-rs) is a tile-based system for safe, idiomatic GPU kernel authoring in the Rust programming language. Extending the Rust ownership model to.
-- **2026-09-15 16:55** · <a href="https://developer.nvidia.com/blog/how-nvidia-nvlink-6-delivers-multi-layer-resiliency-for-ai-factories" target="_blank"><strong>How NVIDIA NVLink 6 Delivers Multi-Layer Resiliency for AI Factories</strong></a> — <em>NVIDIA Technical Blog</em>
-  - For operators of large-scale AI factories, maximizing continuous output is essential for productivity. In massive-scale AI training, every GPU in the cluster...
-- **2026-09-15 16:55** · <a href="https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-deterministic-execution-drives-power-efficient-high-interactivity-inference-on-nvidia-vera-rubin" target="_blank"><strong>How NVIDIA Groq 3 LPX Deterministic Execution Drives Power-Efficient High-Interactivity Inference on NVIDIA Vera Rubin</strong></a> — <em>NVIDIA Technical Blog</em>
-  - Power is a defining constraint for AI factories. As AI workloads demand a full compute platform to serve them, each component of that platform must maximize...
