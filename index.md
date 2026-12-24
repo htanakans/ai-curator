@@ -1,5 +1,6 @@
 # AI / 生成AI クリッピング（最新200件）
 
+- **2026-12-24 02:41** · <a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination" target="_blank"><strong>Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse</strong></a> — <em>Cohere Blog</em>
 - **2026-12-23 02:23** · <a href="https://mistral.ai/news/mistral-discovery" target="_blank"><strong>Mistral Discovery: Frontier AI in the hands of scientists</strong></a> — <em>Mistral AI News</em>
 - **2026-12-23 02:23** · <a href="https://cohere.com/blog/from-ai-agents-to-human-agency" target="_blank"><strong>From AI agents to human agency: four trends to watch in 2027 2026 saw huge advances in AI agents. What will that mean for the future of work, workers, and human agency? Dec 22, 2026 8 min read</strong></a> — <em>Cohere Blog</em>
 - **2026-12-22 03:22** · <a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank"><strong>Updating Claude窶冱 constitution We窶况e updated Claude窶冱 constitution, which describes the character and behavior we窶决e aiming for in training Claude.</strong></a> — <em>Anthropic News</em>
@@ -276,5 +277,3 @@
   - Agentic AI workflows can be used to prepare and validate digital twins for physical AI systems. Agents can inspect 3D scenes, author simulation-relevant data in
 - **2026-09-16 20:37** · <a href="https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor" target="_blank"><strong>TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor</strong></a> — <em>NVIDIA Technical Blog</em>
   - AI agents are moving from cloud data centers to vehicles, robots, and other edge devices. Unlike a chatbot that answers a single prompt, an agent works through.
-- **2026-09-16 16:28** · <a href="https://developer.nvidia.com/blog/translating-cuda-tile-operations-from-python-to-rust-using-agentic-ai" target="_blank"><strong>Translating CUDA Tile Operations from Python to Rust Using Agentic AI</strong></a> — <em>NVIDIA Technical Blog</em>
-  - cuTile Rust (cutile-rs) is a tile-based system for safe, idiomatic GPU kernel authoring in the Rust programming language. Extending the Rust ownership model to.
